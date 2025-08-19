@@ -170,7 +170,7 @@ h2 {
     display: flex;
     justify-content: space-around;
     padding: 32px 64px;
-    width: 800px;
+    width: 1000px;
     background-color: #3882F6;
     color: #f9faf8;
     border-radius: 8px;
@@ -186,5 +186,16 @@ h2 {
 
 .bottom-container .card > button {
     border: 2px solid #F9FAF8;
+}
+
+/* Footer */
+
+.footer {
+    background-color: #1f2937;
+    color: #f9faf8;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
