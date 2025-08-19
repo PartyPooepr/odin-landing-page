@@ -132,3 +132,29 @@ h2 {
     /* font-weight: lighter; */
 }
 
+/* Middle Container */
+
+.middle-container{
+    padding: 75px;
+    background-color: #E5E7EB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.quote {
+    width: 800px;
+    font-size: 36px;
+    text-align: left;
+    font-weight: lighter;
+    font-style: italic;
+}
+
+.sayer {
+    font-size: 24px;
+    font-weight: bold;
+    font-style: italic;
+    text-align: right;
+    margin-right: 39px;
+}
+
