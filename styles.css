@@ -93,3 +93,42 @@ button {
     font-weight: 700;
 }
 
+/* top-container */
+
+.top-container .images .img-content img {
+    height:150px;
+    width: 150px;
+    border: 2px solid rgb(39, 161, 202);
+    border-radius: 8px;
+}
+
+h2 {
+    display: flex;
+    justify-content: center;
+    font-size: 32px;
+    color: #1f2937;
+    font-weight: 900;
+}
+
+.images {
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 16px
+}
+
+.img-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    width: 250px;
+}
+
+.text {
+    width: 150px;
+    text-align: center;
+    /* font-weight: lighter; */
+}
+
