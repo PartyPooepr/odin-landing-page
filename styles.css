@@ -23,8 +23,9 @@ body {
 
 .navbar {
     display: flex;
-    justify-content: space-around;
+    justify-content: center;
     align-items: center;
+    gap: 680px;
 }
 
 .nav-links {
@@ -98,8 +99,8 @@ button {
 .top-container .images .img-content img {
     height:150px;
     width: 150px;
-    border: 2px solid rgb(39, 161, 202);
-    border-radius: 8px;
+    /* border: 2px solid rgb(39, 161, 202); */
+    border-radius: 4px;
 }
 
 h2 {
@@ -129,7 +130,8 @@ h2 {
 .text {
     width: 150px;
     text-align: center;
-    /* font-weight: lighter; */
+    margin-top: 12px;
+    font-weight: lighter;
 }
 
 /* Middle Container */
@@ -153,9 +155,10 @@ h2 {
 .sayer {
     font-size: 24px;
     font-weight: bold;
-    font-style: italic;
+    /* font-style: italic; */
     text-align: right;
-    margin-right: 39px;
+    margin-right: 64px;
+    margin-top: 12px;
 }
 
 /* Bottom Container */
